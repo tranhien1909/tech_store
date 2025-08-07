@@ -78,6 +78,312 @@
         </div>
     </header>
 
+    <!-- Banner -->
+
+    <section class="container my-4">
+        <div class="slide-wrapper">
+            <!-- Banner slide -->
+            <div class="slide-banner">
+                <img id="slideImage" src="resources/img/Slide1.png" alt="slide">
+            </div>
+
+            <!-- Nút điều hướng trái/phải -->
+            <div class="slide-nav left">
+                <i class="fa-solid fa-chevron-left"></i>
+            </div>
+            <div class="slide-nav right">
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search form -->
+    <section class="container mt-4 search-form">
+
+        <div class="tabs">
+            <div class="tab active" onclick="switchTab('flight')"><i class="fa-solid fa-plane-up text-warning"></i> Vé
+                máy
+                bay</div>
+            <div class="tab" onclick="switchTab('hotel')"><i class="fa-solid fa-couch text-primary"></i> Khách sạn
+            </div>
+        </div>
+
+        <div class="tab-container">
+            <!-- Tab: Vé máy bay -->
+            <div id="flight" class="tab-content active">
+                <div class="row">
+                    <div class="col-md-2" style="width: 20%;">
+                        <div class="input-wrapper">
+                            <label><i class="fa-solid fa-location-dot"></i> Điểm đi</label>
+                            <input type="text" id="departureInput" value="Hà Nội (HAN)">
+                        </div>
+                    </div>
+
+                    <div class="col-md-1 icon-flight" style="width: 6%;">
+                        <div class="doichieu">
+                            <img src="resources/img/Doi chieu.png" alt="" style="width: 111%; position: relative;">
+                            <button id="swapButton" class="btn-doichieu"><img src="resources/img/DoiChieu.svg" alt=""
+                                    style="width: 20px;"></button>
+                        </div>
+                    </div>
+
+                    <div class="col-md-2">
+                        <div class="mb-4">
+                            <label><i class="fa-solid fa-calendar-days"></i> Ngày đi</label>
+                            <input type="date" value="2020-10-15" lang="vi" class="date-input-search">
+                        </div>
+                    </div>
+
+                    <div class="col-md-2 khuhoi" style="margin: auto 0px; margin-left: 20px; width: 12%;">
+                        <label>
+                            <input type="checkbox" checked style="width: fit-content;">
+                            <span class="khuhoi">Khứ hồi</span>
+                        </label>
+                    </div>
+
+                    <div class="col-md-3" style="width: 23%;">
+                        <div>
+                            <label>Hạng ghế</label>
+                            <select>
+                                <option>Phổ thông tiết kiệm</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-2" style="width: 20%;">
+                            <div class="input-wrapper">
+                                <label><i class="fa-solid fa-location-dot"></i> Điểm đến</label>
+                                <input type="text" value="Hồ Chí Minh (SGN)" id="destinationInput" style="width: 102%;">
+                            </div>
+                        </div>
+
+                        <div class="col-md-1" style="width: 6.8%;"></div>
+
+                        <div class="col-md-2">
+                            <div class="mb-4">
+                                <label><i class="fa-solid fa-calendar-days"></i> Ngày về</label>
+                                <input type="date" value="2020-10-30" lang="vi" class="date-input-search">
+                            </div>
+                        </div>
+
+                        <div class="col-md-4" style="width: 39%;">
+                            <div class="d-flex mb-3" style="justify-content: space-around;">
+                                <div style="margin-top: 2px; width: 105px; margin: 0px 25px;">
+                                    <label><span><i class="fa-solid fa-person"></i></span> Người lớn</label>
+
+                                    <select>
+                                        <option>02</option>
+                                    </select>
+                                </div>
+                                <div style="margin-top: 2px; width: 105px; margin-right: 25px;">
+                                    <label><span><i class="fa-solid fa-person"></i> Trẻ em</span>
+                                    </label>
+                                    <select>
+                                        <option>01</option>
+                                    </select>
+                                </div>
+                                <div style="margin-top: 2px; width: 105px;">
+                                    <label><span><i class="fa-solid fa-baby"></i> Em bé</span></label>
+                                    <select>
+                                        <option>00</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <button class="search-btn"><a href="{{ route('search" style="color: white">Tìm chuyến
+                                    bay</a></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Tab: Khách sạn -->
+            <div id="hotel" class="tab-content">
+
+                <div class="row">
+                    <div class="col-md-4" style="width: 30.4%;">
+                        <div>
+                            <label><i class="fa-solid fa-location-dot"></i> Điểm đến / Tên khách sạn</label>
+                            <input type="text" value="Đảo Phú Quốc">
+                        </div>
+                    </div>
+                    <div class="col-md-2">
+                        <div>
+                            <label><i class="fa-solid fa-calendar-days"></i> Ngày nhận phòng</label>
+                            <input type="date" value="2020-10-15">
+                        </div>
+                    </div>
+                    <div class="col-md-2">
+                        <div>
+                            <label><i class="fa-solid fa-calendar-days"></i> Ngày trả phòng</label>
+                            <input type="date" value="2020-10-30">
+                        </div>
+                    </div>
+                    <div class="col-md-4" style="width: 36%;">
+                        <div class="d-flex mb-3" style="justify-content: space-around;">
+                            <div style="margin-top: 2px; width: 105px; margin-right: 25px;">
+                                <label><span><i class="fa-solid fa-person"></i></span> Người lớn</label>
+
+                                <select>
+                                    <option>02</option>
+                                </select>
+                            </div>
+                            <div style="margin-top: 2px; width: 105px; margin-right: 25px;">
+                                <label><span><i class="fa-solid fa-person"></i> Trẻ em</span>
+                                </label>
+                                <select>
+                                    <option>01</option>
+                                </select>
+                            </div>
+                            <div style="margin-top: 2px; width: 105px; margin-right: 25px;">
+                                <label><span><i class="fa-solid fa-baby"></i> Em bé</span></label>
+                                <select>
+                                    <option>00</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="filter-toggle-section">
+                        <button id="toggleFilterButton" class="toggle-filter-button">
+                            <i class="fas fa-sliders-h icon-filter"></i> <span>Ẩn bộ lọc: Hạng sao, Khoảng giá...</span>
+                        </button>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-4 hang-sao" style="width: 44%;">
+                            <div>
+                                <div class="stars">
+                                    <button class="stars-item">1 <i class="fa-solid fa-star"></i></button>
+                                    <button class="stars-item">2 <i class="fa-solid fa-star"></i></button>
+                                    <button class="stars-item">3 <i class="fa-solid fa-star"></i></button>
+                                    <button class="stars-item">4 <i class="fa-solid fa-star"></i></button>
+                                    <button class="stars-item">5 <i class="fa-solid fa-star"></i></button>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4">
+                            <div class="price-range">
+                                <input type="range" min="0" max="10000000" value="5000000">
+                                <div class="price-labels">
+                                    <span>0 VND</span>
+                                    <span>10.000.000 VND</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script>
+        const slides = [
+            "resources/img/Slide1.png",
+            "resources/img/Slide2.png"
+        ];
+
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            const imgElement = document.getElementById('slideImage');
+            imgElement.src = slides[index];
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        // Gọi hàm khi trang load lần đầu
+        document.addEventListener('DOMContentLoaded', function () {
+            showSlide(currentSlide);
+
+            // Gắn sự kiện click
+            document.querySelector('.slide-nav.left').addEventListener('click', prevSlide);
+            document.querySelector('.slide-nav.right').addEventListener('click', nextSlide);
+        });
+    </script>
+
+    <script>
+        function switchTab(tab) {
+            const tabButtons = document.querySelectorAll('.tab');
+            const contents = document.querySelectorAll('.tab-content');
+
+            tabButtons.forEach(btn => btn.classList.remove('active'));
+            contents.forEach(c => c.classList.remove('active'));
+
+            document.querySelector(`.tab[onclick="switchTab('${tab}')"]`).classList.add('active');
+            document.getElementById(tab).classList.add('active');
+        }
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const departureInput = document.getElementById('departureInput');
+            const destinationInput = document.getElementById('destinationInput');
+            const swapButton = document.getElementById('swapButton');
+
+            if (swapButton && departureInput && destinationInput) {
+                swapButton.addEventListener('click', function () {
+                    // Lấy giá trị hiện tại của hai input
+                    const departureValue = departureInput.value;
+                    const destinationValue = destinationInput.value;
+
+                    // Hoán đổi giá trị
+                    departureInput.value = destinationValue;
+                    destinationInput.value = departureValue;
+
+                    //Thêm class để kích hoạt CSS animation
+                    departureInput.classList.add('swapped');
+                    destinationInput.classList.add('swapped');
+                    // setTimeout để xóa class sau khi animation kết thúc
+                    setTimeout(() => {
+                        departureInput.classList.remove('swapped');
+                        destinationInput.classList.remove('swapped');
+                    }, 300); // 300ms là thời gian ví dụ cho animation
+                });
+            }
+        });
+    </script>
+
+    <script>
+        //   Ẩn bộ lọc
+        const toggleButton = document.getElementById("toggleFilterButton");
+        const starFilter = document.querySelector(".hang-sao");
+        const priceFilter = document.querySelector(".price-range");
+        const spanText = toggleButton.querySelector("span");
+
+        let isVisible = true;
+
+        toggleButton.addEventListener("click", function () {
+            isVisible = !isVisible;
+
+            // Ẩn/hiện phần lọc
+            starFilter.style.display = isVisible ? "block" : "none";
+            priceFilter.style.display = isVisible ? "block" : "none";
+
+            // Cập nhật text nút
+            spanText.textContent = isVisible ?
+                "Ẩn bộ lọc: Hạng sao, Khoảng giá..." :
+                "Hiện bộ lọc: Hạng sao, Khoảng giá...";
+        });
+    </script>
+
+
 
 
     <section class="web-body">
