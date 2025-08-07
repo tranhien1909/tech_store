@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Trang chủ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="resources/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="bg-white head">
+        <div class="container d-flex justify-content-between align-items-center py-3">
+            <input type="checkbox" name="toggle" id="toggle">
+            <label for="toggle" class="fas fa-bars toggle-icon"></label>
+
+            <div class="d-flex align-items-center">
+                <a href="index.html"><img src="resources/img/Logo.png" alt="logo"></a>
+            </div>
+
+            <div class="menu-wrapper">
+                <ul class="nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="vemaybay.html">
+                            <i class="fa-solid fa-plane-up"></i>
+                            Vé máy bay
+                            <div class="underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hotel.html">
+                            <i class="fa-solid fa-couch"></i>
+                            Khách sạn
+                            <div class="underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="combo.html">
+                            <i class="fa-solid fa-ticket-simple"></i>
+                            Combo ưu đãi
+                            <div class="underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="vevuichoi.html">
+                            <i class="fa-solid fa-ticket"></i>
+                            Vé vui chơi
+                            <div class="underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="news.html">
+                            <i class="fa-solid fa-file"></i>
+                            Tin tức
+                            <div class="underline"></div>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="contact">
+                    <span class="text-contact fw-semibold">
+                        <i class="fa-solid fa-phone" style="color: black"></i>
+                        <span class="hotline">1900 - 2323 - 85</span>
+                    </span>
+                    <div class="login">
+                        <i class="fas fa-basketball" style="color: black; margin-right: 25px;"></i>
+                        <button class="btn btn-warning text-white btn-login">Đăng nhập</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Điểm đến phổ biến -->
+    <section class="container place_phobien">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="section-title">Điểm đến phổ biến</div>
+        </div>
+        <div class="place">
+            <div>
+                <a href="#"><img src="resources/img/Thẻ điểm đến.png" alt=""></a>
+            </div>
+            <div>
+                <a href="#"><img src="resources/img/Thẻ điểm đến1.png" alt=""></a>
+            </div>
+            <div>
+                <a href="#"><img src="resources/img/Thẻ điểm đến2.png" alt=""></a>
+            </div>
+            <div>
+                <a href="#"><img src="resources/img/Thẻ điểm đến3.png" alt=""></a>
+            </div>
+            <div>
+                <a href="#"><img src="resources/img/Thẻ điểm đến2.png" alt=""></a>
+            </div>
+            <div>
+                <a href="#"><img src="resources/img/Thẻ điểm đến3.png" alt=""></a>
+            </div>
+    </section>
+
+    <section class="web-body">
+        <!-- Ưu đãi mới nhất -->
+        <section class="container uudai">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="section-title">Ưu đãi mới nhất</div>
+                <a href="#" class="deal-link">Xem thêm →</a>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="uudai-card">
+                        <a><img src="resources/img/item_Uudai.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="uudai-card">
+                        <a><img src="resources/img/item_Uudai1.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="uudai-card">
+                        <a><img src="resources/img/item_Uudai2.png" alt=""></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Flash Sale -->
+        <section class="container combo">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="section-title">Flash Sale</div>
+                <a href="#" class="deal-link">Xem thêm →</a>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="combo-card">
+                        <a href="#">
+                            <div class="combo-img">
+                                <img src="resources/img/combo1.png" class="w-100">
+                                <div class="discount-badge">
+                                    <img class="discout-icon" src="resources/img/img_voucher.png" alt="">
+                                    <div class="discount-percent">
+                                        -40%
+                                    </div>
+                                </div>
+                                <div class="combo-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="combo-body">
+                                <p class="combo-title mb-1">Combo 3 ngày 2 đêm Hà Nội - Phú Quốc</p>
+                                <div class="combo-info mb-2">
+                                    <div class="combo-title">
+                                        <div>
+                                            <span><i class="fa-regular fa-clock"></i> 3 ngày 2 đêm</span>
+                                        </div>
+                                        <span>Số lượng: 25</span>
+                                    </div>
+                                    <div class="combo-title">
+                                        <div>
+                                            <span><i class="fa-regular fa-hourglass-half"></i> 2 ngày 3h:30m:25s
+                                            </span>
+                                        </div>
+                                        <span>Đã mua: 03</span>
+                                    </div>
+                                    <hr class="dotted-line-combo">
+                                </div>
+                                <div class="mb-2 price">
+                                    <div>
+                                        <span class="original-price">3.863.000 VND</span><br>
+                                        <span>Từ</span><span class="combo-price"> 2.400.000 VND</span>
+                                    </div>
+                                    <div>
+                                        <button class="btn btn-order">Đặt ngay</button>
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+                    <div class="combo-card">
+                        <a href="#">
+                            <div class="combo-img">
+                                <img src="resources/img/combo2.png" class="w-100">
+                                <div class="discount-badge">
+                                    <img class="discout-icon" src="resources/img/img_voucher.png" alt="">
+                                    <div class="discount-percent">
+                                        -40%
+                                    </div>
+                                </div>
+                                <div class="combo-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="combo-body">
+                                <p class="combo-title mb-1">Combo 3 ngày 2 đêm Hà Nội - Phú Quốc</p>
+                                <div class="combo-info mb-2">
+                                    <div class="combo-title">
+                                        <div>
+                                            <span><i class="fa-regular fa-clock"></i> 3 ngày 2 đêm</span>
+                                        </div>
+                                        <span>Số lượng: 25</span>
+                                    </div>
+                                    <div class="combo-title">
+                                        <div>
+                                            <span><i class="fa-regular fa-hourglass-half"></i> 2 ngày 3h:30m:25s
+                                            </span>
+                                        </div>
+                                        <span>Đã mua: 03</span>
+                                    </div>
+                                    <hr class="dotted-line-combo">
+                                </div>
+                                <div class="mb-2 price">
+                                    <div>
+                                        <span class="original-price">3.863.000 VND</span><br>
+                                        <span>Từ</span><span class="combo-price"> 2.400.000 VND</span>
+                                    </div>
+                                    <div>
+                                        <button class="btn btn-order">Đặt ngay</button>
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="combo-card">
+                        <a href="#">
+                            <div class="combo-img">
+                                <img src="resources/img/combo3.png" class="w-100">
+                                <div class="discount-badge">
+                                    <img class="discout-icon" src="resources/img/img_voucher.png" alt="">
+                                    <div class="discount-percent">
+                                        -40%
+                                    </div>
+                                </div>
+                                <div class="combo-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="combo-body">
+                                <p class="combo-title mb-1">Combo 3 ngày 2 đêm Hà Nội - Phú Quốc</p>
+                                <div class="combo-info mb-2">
+                                    <div class="combo-title">
+                                        <div>
+                                            <span><i class="fa-regular fa-clock"></i> 3 ngày 2 đêm</span>
+                                        </div>
+                                        <span>Số lượng: 25</span>
+                                    </div>
+                                    <div class="combo-title">
+                                        <div>
+                                            <span><i class="fa-regular fa-hourglass-half"></i> 2 ngày 3h:30m:25s
+                                            </span>
+                                        </div>
+                                        <span>Đã mua: 03</span>
+                                    </div>
+                                    <hr class="dotted-line-combo">
+                                </div>
+                                <div class="mb-2 price">
+                                    <div>
+                                        <span class="original-price">3.863.000 VND</span><br>
+                                        <span>Từ</span><span class="combo-price"> 2.400.000 VND</span>
+                                    </div>
+                                    <div>
+                                        <button class="btn btn-order">Đặt ngay</button>
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Tải app -->
+        <section class="container dowload-app">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="qr-img">
+                    <img src="resources/img/Thong tin cong ty.png" alt="">
+                </div>
+                <img src="resources/img/Group 353.png" alt="app" class="img-fluid">
+            </div>
+        </section>
+
+        <div class="floating-qr">
+            <img src="resources/img/Frame 159.png" alt="Travel Link Logo" class="logo" style="width: 80%;" />
+            <span class="close-btn">×</span>
+        </div>
+        <!-- Tin tức công nghệ -->
+        <section class="container tintuc">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="section-title">Tin tức công nghệ</div>
+                <a href="#" class="deal-link">Xem thêm →</a>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="tintuc-card">
+                        <div class="tintuc-img">
+                            <img src="resources/img/Tintuc1.png" class="w-100">
+
+                        </div>
+                        <div class="tintuc-body">
+                            <p class="tintuc-title mb-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolore,
+                                quasi obcaecati. Facere nihil in labore.</p>
+                            <div class="tintuc-info mb-4">
+                                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui molestias aut
+                                    delectus
+                                    animi
+                                    recusandae dignissimos molestiae odit corrupti optio deleniti vitae cupiditate
+                                    dolores,
+                                    eaque, iste obcaecati eos veniam possimus officia!</span>
+                            </div>
+
+                            <a class="tintuc-more">
+                                <span>Đọc thêm</span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="tintuc-card">
+                        <div class="tintuc-img">
+                            <img src="resources/img/Tintuc2.png" class="w-100">
+
+                        </div>
+                        <div class="tintuc-body">
+                            <p class="tintuc-title mb-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolore,
+                                quasi obcaecati. Facere nihil in labore.</p>
+                            <div class="tintuc-info mb-4">
+                                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui molestias aut
+                                    delectus
+                                    animi
+                                    recusandae dignissimos molestiae odit corrupti optio deleniti vitae cupiditate
+                                    dolores,
+                                    eaque, iste obcaecati eos veniam possimus officia!</span>
+                            </div>
+
+                            <a class="tintuc-more">
+                                <span>Đọc thêm</span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="tintuc-card">
+                        <div class="tintuc-img">
+                            <img src="resources/img/Tintuc3.png" class="w-100">
+
+                        </div>
+                        <div class="tintuc-body">
+                            <p class="tintuc-title mb-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Dolore,
+                                quasi obcaecati. Facere nihil in labore.</p>
+                            <div class="tintuc-info mb-4">
+                                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui molestias aut
+                                    delectus
+                                    animi
+                                    recusandae dignissimos molestiae odit corrupti optio deleniti vitae cupiditate
+                                    dolores,
+                                    eaque, iste obcaecati eos veniam possimus officia!</span>
+                            </div>
+
+                            <a class="tintuc-more">
+                                <span>Đọc thêm</span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+
+    <script>
+        // Chọn btn stars-item sẽ đổi màu
+        const buttons = document.querySelectorAll('.stars-item');
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Xoá class active ở tất cả button
+                buttons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+            });
+        });
+
+        //   Xoá quảng cáo
+        document.querySelector('.floating-qr .close-btn').addEventListener('click', function () {
+            document.querySelector('.floating-qr').style.display = 'none';
+        });
+    </script>
+
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header" id="chatbotHeader">
+            <div class="chatbot-title">Hỗ trợ & tư vấn</div>
+            <button class="minimize-button" id="minimizeButton">&ndash;</button>
+        </div>
+
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="agent-info">
+                <div class="agent-avatar">H</div>
+                <div class="agent-details">
+                    <div class="agent-name">Hoàng Thị Loan</div>
+                    <div class="agent-role">Chuyên viên CSKH</div>
+                </div>
+                <div class="agent-emojis">
+                    <span>😊</span>
+                    <span>🙂</span>
+                </div>
+            </div>
+
+            <div class="welcome-message">
+                <div style="margin-top: 10px;"><img src="resources/img/chuyenvien.png" alt=""></div>
+                <p>Xin chào <strong>Quý khách!</strong></p>
+                <p>Em là <strong>Hoàng Thị Loan</strong>, chuyên viên chăm sóc khách hàng. Em có thể giúp gì được cho
+                    anh/
+                    chị ạ?</p>
+            </div>
+
+            <div class="tuvan">
+                <button class="start-chat-button">Chat ngay bây giờ</button>
+
+            </div>
+        </div>
+    </div>
+
+    <button class="open-chatbot-button" id="openChatbotButton" style="display: none;">
+        <div class="chatbot-title-minimized">Hỗ trợ & tư vấn</div>
+        <span class="minimize-icon-minimized">&ndash;</span>
+    </button>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const chatbotContainer = document.getElementById('chatbotContainer');
+            const minimizeButton = document.getElementById('minimizeButton');
+            const chatbotHeader = document.getElementById('chatbotHeader'); // Click header cũng thu nhỏ
+            const openChatbotButton = document.getElementById('openChatbotButton');
+
+            // Hàm để thu nhỏ chatbot
+            function minimizeChatbot() {
+                chatbotContainer.classList.add('minimized');
+                openChatbotButton.style.display = 'flex'; // Hiển thị nút "mở"
+                chatbotContainer.style.display = 'none'; // Ẩn hoàn toàn chatbot chính
+            }
+
+            // Hàm để mở rộng chatbot
+            function maximizeChatbot() {
+                chatbotContainer.classList.remove('minimized');
+                openChatbotButton.style.display = 'none'; // Ẩn nút "mở"
+                chatbotContainer.style.display = 'flex'; // Hiện chatbot chính
+            }
+
+            // Gắn sự kiện click cho nút minimize (dấu gạch ngang)
+            minimizeButton.addEventListener('click', minimizeChatbot);
+
+            // Gắn sự kiện click cho header để thu nhỏ (nếu muốn)
+            chatbotHeader.addEventListener('click', (event) => {
+                // Đảm bảo không kích hoạt khi click vào chính nút minimize
+                if (event.target !== minimizeButton && !minimizeButton.contains(event.target)) {
+                    minimizeChatbot();
+                }
+            });
+
+            // Gắn sự kiện click cho nút mở chatbot
+            openChatbotButton.addEventListener('click', maximizeChatbot);
+
+            // Khởi tạo trạng thái ban đầu: chatbot mở
+            maximizeChatbot();
+        });
+    </script>
+
+    <!-- Footer -->
+
+    <footer class="bg-light border-top mt-5">
+        <div class="container py-5 footer-title">
+            <!-- Icon hàng trên -->
+            <div class="row text-center mb-4 footer-1">
+                <div class="col-md-4 mb-3">
+                    <img src="resources/img/Frame 20.png" alt="">
+                </div>
+                <div class="col-md-4 mb-3">
+                    <img src="resources/img/Frame 21.png" alt="">
+                </div>
+                <div class="col-md-4 mb-3">
+                    <img src="resources/img/Frame 22.png" alt="">
+                </div>
+            </div>
+
+            <!-- Link hàng dưới -->
+            <div class="row text-start">
+                <div class="col-md-3 mb-3">
+                    <h6 class="fw-bold">Về Travel Link</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#">Giới thiệu</a></li>
+                        <li><a href="#">Tin tức</a></li>
+                        <li><a href="#">Điều khoản dịch vụ</a></li>
+                        <li><a href="#">Tuyển dụng</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6 class="fw-bold">Dịch vụ liên kết</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#">Travel Go - Đặt xe sân bay</a></li>
+                        <li><a href="#">Travel Hotel - Đặt phòng khách sạn</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6 class="fw-bold">Hướng dẫn & Chính sách</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Chính sách hoàn hủy vé</a></li>
+                        <li><a href="#">Hướng dẫn dịch vụ</a></li>
+                        <li><a href="#">Hướng dẫn đặt vé & thanh toán</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="mb-2">
+                        <select id="languageSelect" class="form-select form-select-sm">
+                            <option selected> Tiếng Việt - VND</option>
+                            <option> English - USD</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="subscribe" class="form-label fw-bold">Đăng ký nhận thông tin và ưu đãi</label>
+                        <div class="input-group input-group-sm">
+                            <input type="email" id="subscribe" class="form-control" placeholder="Email của bạn">
+                            <button class="btn btn-primary" type="button">➤</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Company info -->
+            <div class="row mt-4 small text-secondary">
+                <div class="col-md-9">
+                    <h6 class="text-primary fw-bold">Tổng công ty Viễn thông MobiFone</h6>
+                    <p style="color: #333333">
+                        A: Tòa nhà MobiFone, lô VP1, P. Yên Hoà, Q. Cầu Giấy, Hà Nội<br>
+                        E: cskh@travellink.vn<br>
+                        T: (+84-24)37831800
+                    </p>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="fw-bold">Tải App tại</h6>
+                    <div class="d-flex gap-2">
+                        <a href="#"><img src="resources/img/AppStore.png" alt="App Store"></a>
+                        <a href="#"><img src="resources/img/CHPlay.png" alt="Google Play"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="bg-primary text-white text-center py-2">
+            <small>Copyright © 2025 Travel Link</small><br>
+            <a href="#" class="text-white text-decoration-none me-2"><span><i class="fa-brands fa-facebook"></i>
+                    Facebook</span></a>
+            <a href="#" class="text-white text-decoration-none me-2"><span><i class="fa-brands fa-instagram"></i>
+                    Instagram</span></a>
+            <a href="#" class="text-white text-decoration-none"><span><i class="fa-brands fa-youtube"></i>
+                    Youtube</span></a>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

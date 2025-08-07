@@ -1,0 +1,1694 @@
+* {
+    box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+p {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+img {
+  object-fit: fill;
+}
+
+body {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid #e8eaed;
+    outline: none; 
+    box-shadow: none; 
+    cursor: pointer;
+}
+
+label {
+  color: #99a3ae;
+}
+
+select {
+  padding: 11px!important;
+}
+
+/* Header */
+#toggle {
+  display: none;
+}
+
+.toggle-icon {
+  display: none;
+}
+
+.menu-wrapper {
+  display: flex;
+}
+
+.nav, .contact {
+  display: flex;
+  padding-top: 16px;
+}
+
+.text-contact {
+  display: block;
+  padding: 8px 16px 0 16px;
+}
+
+.login {
+  display: block;
+  padding: 4px 16px;
+}
+
+.nav-link {
+  color: black;
+  justify-items: center;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #2196f3;
+}
+
+.nav-link .underline {
+  width: 40px;
+  height: 7px;
+  background-color: #2196f3;
+  border-radius: 10px;
+  margin-top: 10px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+    .nav-link:hover .underline {
+        opacity: 1;
+    }
+
+    .nav-link.active .underline {
+        opacity: 1;
+    }
+
+    .contact {
+        margin-bottom: 16px;
+        color: #fb7446;
+    }
+
+    .btn-login {
+        background-color: #fb7446;
+    }
+
+    /* Slide */
+    .slide-wrapper {
+      position: relative;
+      border-radius: 10px;
+      overflow: visible;
+      
+    }
+
+    .slide-banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 15px;
+    }
+
+.slide-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 5px 15px rgba(37, 37, 36, 0.3);
+}
+
+.slide-nav.left {
+  left: -30px;
+}
+
+.slide-nav.right {
+  right: -30px;
+}
+
+    .slide-tabs {
+      display: flex;
+      position: absolute;
+      bottom: 10px;
+      left: 20px;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .slide-tabs a {
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: #333;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .slide-tabs a.active {
+      background-color: #ff6600;
+      color: white;
+    }
+
+    .slide-tabs a:hover {
+      background-color: #ffd6b3;
+      color: #000;
+    }
+    
+    .section-title {
+        font-weight: bold;
+        font-size: 1.5rem;
+        margin-top: 2rem;
+    }
+
+  .web-body {
+    margin-top: 17rem;
+  }
+
+  .uudai, .giave, .combo, .place_phobien, .footer-title, .tintuc, .changbay
+  .searchchuyenbay {
+    width: 80%!important;
+  }
+
+    .uudai-card, .flight-card, .combo-card, .news-card, .tintuc-card {
+        border: 1px solid #eee;
+        border-radius: 8px;
+        margin-bottom: 1rem;
+    }
+
+    .uudai-card img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .uudai-card img:hover {
+      transform: scale(1.05);
+    }
+
+    .deal-link {
+      margin-top: 32px;
+      text-decoration: none;
+      color: #2196f3;
+      font-size: 20px;
+      font-weight: 400;
+    }
+
+    .khuhoi, .count-ketqua {
+      color: black;
+      font-size: 16px;
+      font-weight: 400;
+    }
+
+    .count-ketqua {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .btn-sapxep {
+      border: none;
+      color: #2196f3;
+      background-color: white;
+    }
+
+    .thueve {
+      color: #666666;
+      font-size: 16px;
+      font-weight: 400;
+    }
+
+    .hotline {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    /* SearchForm */
+    .search-form {
+      position: absolute;
+      top: 450px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      padding: 10px;
+      border: none;
+      width: 80%;
+    }
+
+          .tabs {
+              display: flex;
+              position: relative;
+              z-index: 1;
+              width: fit-content;
+              border-radius: 10px 10px 0 0;
+              margin-left: 44px;
+          }
+
+          .tab {
+              padding: 15px 30px;
+              cursor: pointer;
+              color: #989898;
+              font-weight: bold;
+              border-radius: 10px 10px 0 0;
+              transition: background-color 0.3s ease, color 0.3s ease;
+              margin-right: 5px;
+              background-color: white;
+              margin-right: 25px;
+          }
+
+          .tab:last-child {
+              margin-right: 0;
+          }
+
+          .tab.active {
+              border-bottom: none;
+              transform: scale(1.05);
+              color: black;
+              
+          }
+
+          .tab-container {
+            box-shadow: 0 5px 15px rgba(37, 37, 36, 0.3);
+            background-color: white;
+            border-radius: 5px;
+            padding: 20px;
+
+          }
+
+    .tab-content {
+      display: none;
+      padding: 20px;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .form-group {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    .form-group > div {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .icon-flight {
+      position: relative;
+    }
+
+    .doichieu {
+      position: absolute;
+      top: 50px;
+      left: -20px;
+    }
+
+    .btn-doichieu {
+      background-color: white;
+      border: 1px solid #e8eaed;
+      padding: 7px;
+      border-radius: 20px;
+      cursor: pointer;
+      position: absolute;
+      top: 33px;
+      width: 28px;
+      height: 28px;
+      left: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .input-wrapper input {
+      width: 100%;
+      display: block; 
+      max-width: none;
+  }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    input[type="text"], input[type="date"], select {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+
+    .search-btn {
+      background: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      float: right;
+      margin-top: 10px;
+      margin: 30px -25px 0px 0px;
+      border-radius: 5px;
+    }
+
+    .stars button {
+      padding: 5px 15px;
+      margin-right: 5px;
+      border: 1px solid white;
+      background-color: white;
+      cursor: pointer;
+      color: #666666;
+      border-radius: 5px;
+    }
+
+    .stars button.active {
+      background: #f1a800;
+      color: white;
+      
+    }
+
+    .filter-toggle-section {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.toggle-filter-button {
+    background: none;
+    border: none;
+    color: #007bff; /* Blue color for the link */
+    font-size: 1.1em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.toggle-filter-button:hover {
+    color: #0056b3;
+}
+
+.toggle-filter-button .icon-filter {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+.hang-sao {
+  margin-left: 35px;
+}
+
+    .price-range {
+      margin-top: 10px;
+    }
+
+    .price-range input[type=range] {
+      width: 100%;
+    }
+
+    .price-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: #666;
+    }
+
+    #flight .row img {
+      width: 26px;
+    }
+
+    /* Combo */
+    .combo-card, .tintuc-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: box-shadow 0.3s;
+      transition: transform 0.3s ease;
+    }
+
+    .combo-title, .tintuc-title {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .combo-card:hover, .tintuc-card:hover {
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      transform: scale(1.05);
+    }
+
+    .combo-img, .tintuc-img {
+      position: relative;
+    }
+    .discount-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      color: white;
+      padding: 4px 8px;
+      font-size: 14px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .discount-icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .discount-percent {
+      position: absolute;
+      top: 20%;
+      left: 30%;
+    }
+
+    .combo-stars {
+      color: #f1a800;
+      font-size: 14px;
+      bottom: 10px;
+      right: 10px;
+      position: absolute;
+      background: none;
+      border-radius: 4px;
+      padding: 2px 6px;
+    }
+
+    .stars-item:hover {
+      background-color: #f1a800;
+      color: white;
+    }
+
+    .combo-body {
+      padding: 16px;
+    }
+    .combo-title {
+      font-size: 15px;
+    }
+    .combo-info {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .price, .price-info {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .combo-price {
+      font-size: 18px;
+      font-weight: bold;
+      color: red;
+    }
+    .original-price {
+      text-decoration: line-through;
+      color: #999;
+      font-size: 14px;
+    }
+    .btn-order {
+      background-color: #007bff;
+      color: white;
+      font-weight: 500;
+    }
+    .btn-order:hover {
+      background-color: #0056b3;
+    }
+    .small-note {
+      font-size: 13px;
+      color: #999;
+    }
+    .book-later {
+      color: #00b35f;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .place {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: space-around;
+    }
+
+        .place a img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .place a img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    .footer-1 {
+      background-color: #f2f4f8;
+    }
+
+    .fw-bold {
+      color: #2196f3;
+    }
+
+    #subscribe {
+      padding: 11px;
+    }
+
+    .list-unstyled li {
+      margin-top: 25px;
+    }
+
+    .list-unstyled li a {
+      text-decoration: none;
+      color: #666666;
+      margin-top: 5px;
+    }
+
+    .dowload-app {
+      background-color: #204b73;
+      margin-top: 5rem;
+      position: relative;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .qr-img {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: absolute;
+      left: 35%;
+    }
+
+    /* Mã QR công ty */
+    .floating-qr {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      width: 140px;
+      padding: 10px;
+      z-index: 9999;
+    }
+
+    .tintuc-body {
+      padding: 25px;
+    }
+
+    .tintuc-title {
+      font-weight: 600;
+    }
+
+    .tintuc-more {
+      text-decoration: none;
+      color: #2196f3;
+      font-weight: 600;
+      cursor: pointer;
+
+    }
+
+@media (max-width: 1400px) {
+  .toggle-icon {
+    display: block;
+    font-size: 24px;
+    cursor: pointer;
+    margin-right: 20px;
+  }
+
+  .menu-wrapper > .nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 30%;
+    background: #fff;
+    padding: 10px 20px 0px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 999;
+  }
+
+  #toggle:checked ~ .menu-wrapper > .nav {
+    display: flex;
+  }
+
+  .search-form {
+    top: 385px;
+  }
+
+}
+
+@media (max-width: 1220px) {
+  .search-form {
+    top: 385px;
+  }
+
+  .web-body {
+    margin-top: 20rem;
+  }
+}
+
+@media (max-width: 990px) {
+  .search-form {
+    top: 255px;
+  }
+}
+
+@media (max-width: 770px) {
+  .toggle-icon {
+    display: block;
+    z-index: 9999;
+  }
+
+  .menu-wrapper {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 70%;
+    background: white;
+    padding: 10px 20px 0px 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    z-index: 999;
+  }
+
+    .menu-wrapper > .nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 105px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    padding: 10px 20px 0px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 999;
+  }
+
+    .contact {
+    display: block;
+    gap: 20px;
+  }
+
+  #toggle:checked ~ .menu-wrapper {
+    display: flex;
+  }
+
+  .logo-area {
+    z-index: 10000;
+  }
+
+    .web-body {
+    margin-top: 48rem;
+  }
+}
+
+.floating-qr .close-btn {
+  position: absolute;
+  top: 12px;
+  right: 38px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #444;
+}
+/* Page Khách sạn */
+.note-khachsan {
+
+}
+
+.stars-khachsan {
+    color: #f1a800;
+    font-size: 14px;
+    bottom: 10px;
+    left: 10px;
+    position: absolute;
+    background: none;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+.note-quantity-khachsan {
+    color: white;
+    font-size: 14px;
+    bottom: 10px;
+    right: 10px;
+    position: absolute;
+    background: none;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+.khachsan-card {
+  border: none!important;
+}
+
+.price-khachsan {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Slide */
+.slide-text {
+    position: absolute;
+    top: 50%;
+    color: white;
+    left: 10%;
+}
+
+.text-head {
+  font-weight: 600;
+}
+
+/* Page Chi tiết tin tức */
+.header-links {
+            margin-bottom: 20px;
+            font-size: 0.9em;
+            color: #777;
+        }
+        .header-links a {
+            text-decoration: none;
+            color: black;
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        span.level3 {
+            color: #007bff;
+        }
+        .header-links a:hover {
+            color: #007bff
+        }
+
+        .title {
+          justify-items: center;
+          text-align: center;
+        }
+
+        .hotel-content {
+          width: 90%;
+        }
+
+        .divider {
+          border: none; 
+          border-top: 1.5px solid black; 
+          width: 170px; 
+          margin: 20px auto 20px auto;
+
+      }
+
+      hr {
+          opacity: 1;
+      }
+
+        .hotel-title {
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .highlight-box {
+            background-color: #e6f7ff; 
+            border-left: 5px solid #007bff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .image-section img {
+            margin-bottom: 30px;
+            width: 100%;
+        }
+
+        .section-title {
+          text-align: center;
+        }
+
+        .section-news-title {
+          font-weight: bold;
+          font-size: 2rem;
+          margin-top: 2rem;
+        }
+
+        /* Gái vé tốt nhất */
+
+  .ticket-card {
+    background-color: #fff;
+    border-radius: 7px;
+    width: 100%;
+    max-width: 450px; 
+    position: relative;
+    overflow: hidden;
+
+}
+
+.ticket-container {
+    border: 1px solid #e4e7eb;
+
+}
+
+.ticket-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 12px;
+}
+
+.airline-info {
+    display: flex;
+    align-items: center;
+}
+
+.airline-logo {
+    width: 71px; 
+    height: auto;
+    margin-right: 10px;
+}
+
+.airline-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #e74c3c; /* Red color */
+}
+
+.aircraft-info {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.dotted-line {
+    border-top: 2px dashed #e4e7eb; 
+    position: relative; 
+    margin-top: -15px;
+}
+
+.dotted-line-combo {
+    border-top: 2px dashed #e4e7eb; 
+}
+
+.dotted-line::before,
+.dotted-line::after {
+    content: '';
+    position: absolute;
+    top: 50%; 
+    transform: translateY(-50%); 
+    width: 20px; 
+    height: 20px; 
+    background-color: white; 
+    border-radius: 50%; 
+    border: 1px solid #e4e7eb; 
+    z-index: 1; 
+}
+
+.dotted-line::before {
+    left: -10px; 
+}
+
+.dotted-line::after {
+    right: -10px; 
+}
+
+
+.flight-details {
+  padding: 10px 13px;
+  display: flex;
+  justify-content: space-between;
+  justify-items: center;
+}
+
+.time,
+.code {
+  font-size: 14px;
+  color: black;
+  font-weight: 600;
+}
+
+.duration, .flight-type {
+  font-size: 12px;
+  color: #666666;
+  font-weight: 400;
+}
+
+.city,
+.flight-details .duration-info {
+  font-size: 10px;
+  color: #666666;
+  font-weight: 400;
+}
+
+.departure, .duration-info, .arrival {
+  justify-items: center;
+} 
+
+.airline-price {
+  text-align: start;
+}
+
+.custom-btn {
+      padding: 5px 25px;
+}
+
+.price-text {
+  color: #EC232B;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.thue {
+  color: black;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.coin {
+  color: #FF5D00;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* Phân trang */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Arial, sans-serif;
+  justify-content: center;
+}
+
+.pagination a,
+.pagination span {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  transition: background-color 0.3s, color 0.3s;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.pagination a:hover {
+  background-color: #e0e0e0;
+}
+
+.pagination a.active {
+  background-color: #2196f3;
+  color: white;
+  font-weight: bold;
+}
+
+/* Page Combo */
+.main-content {
+  flex: 2;
+}
+
+.main-content img {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.booking-box {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  height: fit-content;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.new-price {
+  color: #EC232B;
+  font-size: 24px;
+  font-weight: bold;
+  font-weight: 600;
+}
+
+.discount {
+  background: #EC232B;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  margin-bottom: 15px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 3px;
+}
+
+.price-item p {
+  margin: 10px 0;
+}
+
+.price-item input {
+  width: 40px;
+  margin-left: 10px;
+}
+
+.total {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #d32f2f;
+}
+
+.note {
+  font-size: 13px;
+  color: black;
+  margin-top: 10px;
+}
+
+.btn-use {
+  background: #FF5D00;
+  color: white;
+  width: 100px;
+  height: 38px;
+  padding: 0 12px;
+  margin-top: 15px;
+  border: none;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  box-sizing: border-box;
+  justify-content: center;
+  text-align: center;
+}
+
+.btn-book {
+ background-color: #2196F3;
+  color: white;
+  width: 100%;
+  height: 38px;
+  border-radius: 4px;
+  justify-content: center;
+  text-align: center;
+  border: none;
+
+}
+
+.btn-use:hover {
+  background: #e65502;
+}
+
+.btn-book:hover {
+  background: #1976d2;
+}
+
+.combo-container {
+  display: flex;
+  gap: 30px;
+}
+
+.combo-detail-title, .combo-detail-tomtat {
+  display: flex;
+}
+
+.detail-title {
+  font-size: 24px;
+  font-weight: 500;
+  padding-right: 10px;
+}
+
+.combo-rating {
+  color: #FFC107;
+  margin-top: 7px;
+}
+
+.combo-detail-tomtat span {
+  margin: 10px 30px 10px 0;
+  color: #666666;
+}
+
+.combo-detail-hr {
+  border: none; 
+  border-top: 2px solid #e0e0e0; 
+  width: 100%; 
+  margin: 20px 0; 
+  color: #E4E7EB;
+}
+
+.combo-detail-content .title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #2196F3;
+  text-align: start;
+
+}
+
+.amenities {
+  color: black;
+}
+
+.amenities .day {
+  font-weight: 500;
+}
+
+.choose-departure-date {
+  font-size: 13px;
+  font-weight: 400;
+  color: black;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+}
+
+.total .total-text {
+  font-size: 14px;
+  color: black;
+}
+
+.total #total-number {
+  font-size: 18px;
+  font-weight: 600;
+  color: #EC232B;
+}
+
+.buy {
+  display: flex;
+  justify-content: space-between;
+}
+
+.object-user {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.price-user {
+  font-size: 12px;
+  font-weight: 500;
+  color: #EC232B;
+  background-color: #FDF4EC;
+  border-radius: 10px;
+  padding: 5px 10px;
+}
+
+.btn-update-quantity {
+  background-color: white;
+  color: #2196F3;
+  border: 1px solid #2196F3;
+  width: 54px;
+  border-radius: 50%;
+  justify-content: center;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  box-sizing: border-box;
+    display: flex;
+    padding: 0;
+        height: 25px;
+}
+
+.user {
+  display: flex;
+  justify-content: space-between;
+  width: 60%;
+}
+
+.counter {
+  display: flex;
+  width: 30%;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  border-color: white;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.quantity-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.btn-update-quantity:disabled {
+    color: #99A3AE;
+    cursor: not-allowed;
+    border: 1px solid #99A3AE;
+}
+
+.date-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.date-wrapper .calendar-icon {
+    position: absolute;
+    left: 10px;
+    z-index: 2;
+    color: white;
+    pointer-events: none; 
+}
+
+.date-input {
+    padding: 10px 10px 10px 35px!important;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    width: 180px;
+}
+
+.date-input::-webkit-calendar-picker-indicator {
+    opacity: 0; 
+}
+
+/* Slide Combo */
+.slide-wrapper-combo {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+.slide-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  gap: 3px;
+
+}
+
+.slide-img-combo {
+  width: 33.3333%; /* 1/3 màn hình */
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.nav-combo {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #000000;
+  color: #fff;
+  border: none;
+  font-size: 24px;
+  padding: 0px 10px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  opacity: 0.7;
+}
+
+.prev-combo { left: 10px; }
+.next-combo { right: 10px; }
+
+.nav-combo:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.list {
+  position: absolute;
+  z-index: 20;
+  background-color: white;
+  top: 73%;
+  right: 15%;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.content-search {
+  display: flex;
+
+}
+
+.result {
+  flex: 2;;
+}
+
+.luachon-search {
+    flex: 1;
+    background-color: #F4F4F4;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 20px 25px;
+    width: 100%;
+    max-width: 280px; /* Độ rộng tối đa của filter card */
+    box-sizing: border-box;
+    margin-right: 20px;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+}
+
+.filter-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    cursor: pointer; /* Biến toàn bộ dòng thành clickable */
+}
+
+.form-check-input {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #ccc;
+    border-radius: 4px; /* Slightly rounded corners for checkbox */
+    margin-right: 10px;
+    flex-shrink: 0; /* Prevent checkbox from shrinking */
+    appearance: none; /* Hide default checkbox */
+    -webkit-appearance: none; /* Hide default checkbox for Webkit */
+    background-color: #fff;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Custom checkbox checked state */
+.form-check-input:checked {
+    background-color: #007bff; /* Blue fill */
+    border-color: #007bff; /* Blue border */
+}
+
+.form-check-input:checked::before {
+    content: '\2713'; /* Checkmark unicode character */
+    display: block;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1; /* Adjust line-height to center the checkmark */
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.form-check-label {
+    font-size: 14px;
+    color: black;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+/* Actions buttons */
+.filter-actions {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column; /* Xếp chồng các nút */
+    gap: 10px; /* Khoảng cách giữa các nút */
+}
+
+.btn-apply {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: 100%; /* Đảm bảo nút chiếm toàn bộ chiều rộng */
+}
+
+.btn-apply:hover {
+    background-color: #0056b3;
+}
+
+.btn-reset {
+    background: none;
+    color: #666666;
+    border: none;
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none; /* Loại bỏ gạch chân mặc định của link */
+    transition: color 0.2s ease;
+    width: 100%;
+    text-align: center; /* Căn giữa text cho nút reset */
+}
+
+.btn-reset:hover {
+    color: #0056b3;
+    text-decoration: underline; /* Thêm gạch chân khi hover */
+}
+
+.date-input-search {
+
+}
+
+.date-input-search::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+}
+
+/* Chatbot */
+.chatbot-container {
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 320px; /* Chiều rộng cố định của chatbot */
+    overflow: hidden; /* Quan trọng để ẩn nội dung khi thu nhỏ */
+    display: flex;
+    flex-direction: column;
+    position: fixed; /* Giữ chatbot ở vị trí cố định */
+    bottom: 0px;
+    right: 20px;
+    z-index: 1000;
+    transition: all 0.3s ease-in-out; /* Hiệu ứng chuyển động mượt mà */
+    height: auto; /* Chiều cao tự động khi mở rộng */
+    max-height: 500px; /* Chiều cao tối đa khi mở rộng */
+}
+
+/* Chatbot Header */
+.chatbot-header {
+    background-color: #3498db; /* Màu xanh dương giống ảnh */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    cursor: pointer; /* Cho phép click vào header để thu nhỏ/mở rộng */
+}
+
+.chatbot-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.minimize-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0 5px;
+    line-height: 1;
+}
+
+/* Chatbot Body */
+.chatbot-body {
+    background-color: #fff;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    overflow-y: auto;
+    height: 100%;
+
+    
+}
+
+.tuvan {
+  position: absolute;
+  bottom: 0;
+    padding: 5px;
+    width: 100%;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+/* Agent Info */
+.agent-info {
+    display: flex;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #eee;
+    padding: 20px 10px;
+    box-shadow: 0 2px 10px rgba(43, 43, 43, 0.1);
+
+}
+
+.agent-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #C3D7EA; /* Màu xanh lá cây cho avatar */
+    color: #71629D;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.agent-details {
+    flex-grow: 1;
+}
+
+.agent-name {
+    font-weight: bold;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.agent-role {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.agent-emojis span {
+    font-size: 1.2rem;
+    margin-left: 8px;
+}
+
+/* Welcome Message */
+.welcome-message {
+    text-align: center;
+    overflow-y: auto;
+    flex-grow: 1;
+    padding: 20px 20px 40px 20px;
+    margin-bottom: 30px;
+
+}
+
+.welcome-message p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.welcome-message strong {
+    color: black;
+    font-weight: 600;
+}
+
+.start-chat-button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: 100%;
+}
+
+.start-chat-button:hover {
+    background-color: #2980b9;
+}
+
+/* State for minimized chatbot */
+.chatbot-container.minimized {
+    height: 50px; /* Chiều cao khi thu nhỏ (chỉ hiển thị header) */
+    max-height: 50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    /* Các thuộc tính khác như width, position fixed giữ nguyên */
+}
+
+/* Hide body content when minimized */
+.chatbot-container.minimized .chatbot-body {
+    display: none;
+}
+
+
+/* Open Chatbot Button (when main chatbot is minimized) */
+.open-chatbot-button {
+    background-color: #3498db; /* Màu xanh dương giống header */
+    color: white;
+    border: none;
+    border-radius: 10px 10px 0 0;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 320px; /* Cùng chiều rộng với chatbot */
+    position: fixed;
+    bottom: 0px;
+    right: 20px;
+    z-index: 999; /* Đặt dưới chatbot chính nếu nó không ẩn đi hẳn */
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.chatbot-title-minimized {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.minimize-icon-minimized {
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1;
+}
